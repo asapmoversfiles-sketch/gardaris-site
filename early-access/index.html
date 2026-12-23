@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src https://app.gardaris.net; form-action 'none'; base-uri 'none'; object-src 'none'">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Gardaris early access</title>
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="ea.css">
+</head>
+<body>
+<header><img src="mark.webp" alt="" width="34" height="38"><svg viewBox="0 0 232 22" fill="none" stroke="currentColor" stroke-width="3.6" role="img" aria-label="Gardaris"><path d="M25 3H8Q3 3 3 8v6q0 5 5 5h15v-7H13"/><path d="M33 20 45 4l12 16"/><path d="M66 20V3h16q5 0 5 4.500T82 12h-9m6 0 8 8"/><path d="M97 19V3h12q9 0 9 8t-9 8H97"/><path d="M126 20l12-16 12 16"/><path d="M159 20V3h16q5 0 5 4.500t-5 4.500h-9m6 0 8 8"/><path d="M191 2v18"/><path d="M227 3h-18q-5 0-5 4t5 4h13q5 0 5 4t-5 4h-19"/></svg></header>
+<main>
+<div class="tx">
+<h1>Get early access</h1>
+<p class="lead">The business advisor in your pocket, for every company with trucks. Tell us a little about yours. Your answers decide what we open first.</p>
+<ul><li>No payment and no obligation</li><li>A person reads every request</li><li>We write to you when a part that fits your company opens</li></ul>
+<img class="sh" src="shield.webp" alt="" width="672" height="756">
+</div>
+<div class="card" id="box">
+<form id="f" novalidate>
+<p class="pre" id="pre" hidden></p>
+<div class="f2"><label>First name<input id="name" name="name" autocomplete="given-name" maxlength="80" required></label>
+<label>Company name<input id="company" name="company" autocomplete="organization" maxlength="120" required aria-describedby="ch"></label></div>
+<p class="sm" id="ch">Not open yet? Write the name you plan to use.</p>
+<label>Email<input id="email" name="email" type="email" autocomplete="email" maxlength="160" required></label>
+<label>Phone, if you prefer a call<input id="phone" name="phone" type="tel" autocomplete="tel" maxlength="40"></label>
+<div class="f2"><label>Kind of company<select id="kind"><option value="">Choose</option><option>Moving</option><option>Trucking</option><option>Both</option><option>Other business with trucks</option><option>Not open yet</option></select></label>
+<label>Trucks<select id="trucks"><option value="">Choose</option><option>None yet</option><option>1</option><option>2 to 10</option><option>11 to 50</option><option>51 to 200</option><option>Over 200</option></select></label></div>
+<label>What do you want help with first?<select id="need"><option value="">Choose</option><option>Customers or loads</option><option>DOT compliance and paperwork</option><option>Drivers and crews</option><option>Money</option><option>Getting the company open</option><option>Calls and messages</option><option>Cameras and safety</option><option>Seeing where everyone is</option></select></label>
+<label id="eldl" hidden>ELD you use today<input id="eld" maxlength="80" autocomplete="off"></label>
+<label>Anything else we should know<textarea id="more" maxlength="600" rows="3"></textarea></label>
+<label>Language we should write in<select id="lang"><option>English</option><option>Español</option><option>Русский</option></select></label>
+<label class="hp" aria-hidden="true">Website<input id="website" name="website" tabindex="-1" autocomplete="off"></label>
+<button id="go" type="submit">Request early access</button>
+<p class="err" id="err" role="alert"></p>
+<p class="sm">We use your answers only to contact you about early access. To have them deleted, write to <a href="mailto:hello@gardaris.com">hello@gardaris.com</a>.</p>
+<noscript><p class="err">This form needs JavaScript. You can write to hello@gardaris.com instead.</p></noscript>
+</form>
+</div>
+</main>
+<script src="ea.js"></script>
+</body>
+</html>

@@ -33,8 +33,8 @@
     if (!v('company')) return bad('company', 'Please write a company name, or the name you plan to use.');
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v('email'))) return bad('email', 'Please check the email address.');
     const note = ['EARLY ACCESS' + ($('trucks').selectedIndex > 3 ? ' (fleet)' : ''), v('kind') && 'Company type: ' + v('kind'), v('trucks') && 'Trucks: ' + v('trucks'), need() && 'Wants help with: ' + need(),
-      !$('eldl').hidden && v('eld') ? 'ELD: ' + v('eld') : '', 'Write in: ' + $('lang').value, v('more') ? 'Comment: ' + v('more') : ''].filter(Boolean).join(' · ');
-    const body = new URLSearchParams({ name: v('name'), company: v('company'), email: v('email'), phone: v('phone'), note, lang: $('lang').selectedIndex === 1 ? 'es' : 'en', website: $('website').value });
+      !$('eldl').hidden && v('eld') ? 'ELD: ' + v('eld') : '', v('more') ? 'Comment: ' + v('more') : ''].filter(Boolean).join(' · ');
+    const body = new URLSearchParams({ name: v('name'), company: v('company'), email: v('email'), phone: v('phone'), note, lang: 'en', website: $('website').value });
     const label = $('go').textContent; $('go').disabled = true; $('go').textContent = 'Sending';
     try {
       const left = 2700 - (Date.now() - opened); if (left > 0) await wait(left);   // the server drops anything faster than 2.5 s as a bot

@@ -206,4 +206,11 @@ nav{background:none}nav.on{background:#05091bf0}nav.on.ov,nav.ov{background:line
 .nm .c{display:block}
 @media(max-width:860px){.mr{grid-template-columns:minmax(0,1fr)}.mr h2,.mr .lead{min-height:0}#faq .rw{margin-top:22px}#ask .al{flex-wrap:nowrap;margin-inline:-20px;padding-inline:20px;overflow-x:auto}#ask .al button{flex:none;min-height:44px;font-size:15px}#ask .ac{min-height:0}.uh{top:0;padding-top:76px;background:linear-gradient(#04081c 74%,#04081c00)}.nm .c{display:none}.ho .btn{width:100%}#decide{padding-block:56px}}
 @media(min-width:861px){.h1 h1{font-size:clamp(40px,5.15vw,96px)}}
-.rd .im{width:1914px;height:820px}#vd{opacity:0;transition:opacity .4s}#check .lead{max-width:24em;color:#dbe3fb}
+/* Alex 12/24: a heading must not show through the top bar */
+nav{transition:none}nav.on{background:#05091b}.tc .p{height:200px}nav.on.ov{background:linear-gradient(#05091bcc,#05091b00)}
+/* Astra 12/24: native pictures, no grey veil, headline clear of the truck */
+.rd:after{background:linear-gradient(#030716b3 0,#0307164d 13%,#03071600 34%)}
+.say p{font-size:clamp(48px,min(5.5vw,8.6vh),96px);line-height:1.04;letter-spacing:-.035em;text-shadow:none}
+.say.k{padding-top:max(86px,11.5vh);padding-left:max(40px,7vw)}
+@media(max-width:860px){.say.k{padding-top:max(92px,14svh);padding-left:6vw}.say p{font-size:clamp(36px,10.5vw,60px);line-height:1.08;letter-spacing:-.025em}}
+#vd{opacity:0;transition:opacity .4s}#check .lead{max-width:24em;color:#dbe3fb}
